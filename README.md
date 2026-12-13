@@ -5,6 +5,7 @@ Selected software engineering projects by Mohamed Amine EL OUAJID, a student at 
 | Project | Technical focus |
 | --- | --- |
 | [ft_irc](https://github.com/el-ouajid/FT_IRC) | C++98, networking, IRC protocol |
+| [Inception](https://github.com/el-ouajid/Inception) | Docker Compose, Linux, Nginx, WordPress, MariaDB |
 | [MiniShell](https://github.com/el-ouajid/MiniShell) | C, Unix processes, shell parsing |
 | [Cub3D](https://github.com/el-ouajid/Cub3D) | C, raycasting, graphics |
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | C, Unix signals, IPC |
