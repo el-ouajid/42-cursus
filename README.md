@@ -26,8 +26,7 @@ Public coursework by Mohamed Amine EL OUAJID at 1337 (42 Network). Open a projec
 | [Libft](https://github.com/el-ouajid/libft) | A static C library with memory, string, character, and linked-list utilities. |
 | [Get Next Line](https://github.com/el-ouajid/get-next-line) | Buffered line reading in C, including a version that tracks multiple file descriptors. |
 | [ft_printf](https://github.com/el-ouajid/ft-printf) | Variadic arguments and format conversion in C. |
-| [Push Swap](https://github.com/el-ouajid/push-swap) | Sorting integers with two stacks and a restricted set of operations. |
-| [Pushy](https://github.com/el-ouajid/pushy) | An earlier Push Swap implementation that builds a static archive. |
+| [Push Swap](https://github.com/el-ouajid/pushy) | Sorting integers with two stacks and a restricted set of operations. |
 
 ## C++98 coursework
 
