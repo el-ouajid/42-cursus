@@ -4,6 +4,7 @@ Selected coursework by Mohamed Amine EL OUAJID at 1337 (42 Network). Each reposi
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Inception](https://github.com/el-ouajid/Inception) | A Docker Compose stack with Nginx HTTPS, WordPress on PHP-FPM, and MariaDB, backed by persistent storage. |
 | [ft_irc](https://github.com/el-ouajid/FT_IRC) | A C++98 IRC server using TCP sockets and `poll` to handle multiple clients, with registration, channels, and messaging. |
 | [MiniShell](https://github.com/el-ouajid/MiniShell) | A collaborative Unix shell in C with tokenization, environment expansion, built-ins, pipelines, and redirections. |
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | Local interprocess messaging that encodes bytes with two POSIX signals. |
