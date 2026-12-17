@@ -31,17 +31,12 @@ Public coursework by Mohamed Amine EL OUAJID at 1337 (42 Network). Open a projec
 
 ## C++98 coursework
 
-| Module | Focus |
+| Modules 00–04 | Modules 05–09 |
 | --- | --- |
-| [00](https://github.com/el-ouajid/CPP_00) | Classes and console I/O |
-| [01](https://github.com/el-ouajid/CPP_01) | Object lifetime, references, and streams |
-| [02](https://github.com/el-ouajid/CPP_02) | Fixed-point numbers and operator overloading |
-| [03](https://github.com/el-ouajid/CPP_03) | Inheritance |
-| [04](https://github.com/el-ouajid/CPP_04) | Runtime polymorphism and deep copying |
-| 05 | Exceptions and form classes. Repository publication pending. |
-| [06](https://github.com/el-ouajid/CPP_06) | Scalar conversions, pointer serialization, and runtime type identification |
-| [07](https://github.com/el-ouajid/Cpp07) | Function and class templates |
-| [08](https://github.com/el-ouajid/CPP_08) | Standard library containers and iterators |
-| [09](https://github.com/el-ouajid/CPP_09) | Exercise outline covering containers and algorithms |
+| [CPP_00](https://github.com/el-ouajid/CPP_00)<br>Classes and console I/O | **CPP_05** · Publication pending<br>Exceptions and form classes |
+| [CPP_01](https://github.com/el-ouajid/CPP_01)<br>Object lifetime, references, and streams | [CPP_06](https://github.com/el-ouajid/CPP_06)<br>Scalar conversions, pointer serialization, and runtime type identification |
+| [CPP_02](https://github.com/el-ouajid/CPP_02)<br>Fixed-point numbers and operator overloading | [CPP_07](https://github.com/el-ouajid/CPP_07)<br>Function and class templates |
+| [CPP_03](https://github.com/el-ouajid/CPP_03)<br>Inheritance | [CPP_08](https://github.com/el-ouajid/CPP_08)<br>Standard library containers and iterators |
+| [CPP_04](https://github.com/el-ouajid/CPP_04)<br>Runtime polymorphism and deep copying | [CPP_09](https://github.com/el-ouajid/CPP_09)<br>Exercise outline for containers and algorithms |
 
 [GitHub profile](https://github.com/el-ouajid)
